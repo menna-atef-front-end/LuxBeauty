@@ -1,0 +1,102 @@
+/* Small devices (landscape phones, 576px and up) */
+@media (min-width: 0px) and (max-width: 576px) {
+    .serumContainer {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .gallerySerum {
+        margin-left: 0px;
+        padding-bottom: 30px;
+    }
+
+    .serum {
+        width: 79px;
+    }
+
+    /* . Start Related Products */
+    .ContainerBox1 {
+        margin-bottom: 37px;
+    }
+
+    /* . Start Related Products */
+     /* Subscribe */
+  .subCpntainer {
+    display: flex;
+    flex-direction: column;
+  }
+  .subscribeButton {
+    margin-top: 10px;
+    width: 402px;
+    height: 53px;
+    margin-left: -3px;
+  }
+
+}
+
+
+/* Medium devices (tablets, 768px and up) */
+@media (min-width: 577px) and (max-width: 768px) {
+    .serumContainer {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .gallerySerum {
+        margin-left: 0px;
+        padding-bottom: 30px;
+    }
+
+    .serum {
+        width: 104px;
+    }
+
+    /* . Start Related Products */
+    .ContainerBox1 {
+        margin-bottom: 37px;
+    }
+}
+
+/* Large devices (desktops, 992px and up) */
+@media (min-width: 769px) and (max-width: 992px) {
+    .gallerySerum {
+        margin-left: 80px;
+        padding-bottom: 30px;
+    }
+
+    .serum {
+        width: 65px;
+    }
+
+    .serumBig {
+        width: 273px;
+    }
+
+    /* . Start Related Products */
+    .ContainerBox1 {
+        margin-bottom: 37px;
+    }
+}
+
+/* X-Large devices (large desktops, 1200px and up) */
+@media (min-width: 993px) and (max-width: 1200px) {
+    .gallerySerum {
+        margin-left: 80px;
+        padding-bottom: 30px;
+    }
+
+    .serum {
+        width: 87px;
+    }
+
+    .serumBig {
+        width: 359px;
+    }
+       /* . Start Related Products */
+    .ContainerBox1 {
+        margin-bottom: 37px;
+    }
+}
+
+/* XX-Large devices (larger desktops, 1400px and up) */
+@media (min-width: 1201px) and (max-width: 1400px) {}

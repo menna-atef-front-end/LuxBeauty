@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LuxBeauty</title>
+    <link rel="stylesheet" href="./CSS/product.css" />
+    <link rel="stylesheet" href="./CSS/all.css" />
+    <link rel="stylesheet" href="./CSS/all.min.css" />
+    <link rel="stylesheet" href="./CSS/bootstrap.min.css" />
+    <link rel="stylesheet" href="./CSS/mediaProduct.css" />
+    <link rel="icon" href="./Media/logo.png" type="image/x-icon" />
+  </head>
+  <body>
+    <!-- Start Navbar -->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+      <div class="container-fluid">
+        <div class="logo-container">
+          <img src="./Media/logo.png" alt="Logo" width="35" height="28" />
+          <a class="navbar-brand" href="#">LuxBeauty</a>
+        </div>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link" aria-current="page" href="./homePage.html"
+                >Homepage</a
+              >
+            </li>
+            <li class="nav-item">
+              <a
+                class="nav-link"
+                href="./productCategories.html"
+                
+                >Categories</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./product.html" style="color: #fd7981; font-weight: 700">Product Detail</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link active" href="Instagram Feed.html"
+                >Instagram Feed</a
+              >
+            </li>
+          </ul>
+          <form class="d-flex" role="search">
+            <input
+              class="form-control me-4"
+              type="search"
+              placeholder="Search Products..."
+              aria-label="Search"
+            />
+          </form>
+        </div>
+      </div>
+    </nav>
+    <!-- End Navbar -->
+    <!-- Start LuxBeauty Radiant Glow Serum -->
+    <div class="serumContainer">
+      <div class="gallerySerum">
+        <div class="bigimg">
+          <img
+            src="./mediaProduct/bigImg.jfif"
+            alt=""
+            class="serumBig"
+            id="big"
+          />
+        </div>
+        <div class="fourimg">
+          <img
+            src="./mediaProduct/bigImg.jfif"
+            alt=""
+            class="serum"
+            id="small"
+            onclick="myfunction(this)"
+          />
+          <img
+            src="./mediaProduct/img2.jfif"
+            alt=""
+            class="serum"
+            id="small"
+            onclick="myfunction(this)"
+          />
+          <img
+            src="./mediaProduct/img3.jfif"
+            alt=""
+            class="serum"
+            id="small"
+            onclick="myfunction(this)"
+          />
+          <img
+            src="./mediaProduct/img4.jfif"
+            alt=""
+            class="serum"
+            id="small"
+            onclick="myfunction(this)"
+          />
+        </div>
+      </div>
+      <!-- ---------------------------------------------------------------- -->
+      <div class="serumInfo">
+        <h1 class="luxH1">LuxBeauty Radiant Glow Serum</h1>
+        <p class="Unlock">
+          Unlock your skin's luminosity with our meticulously crafted Radiant
+          Glow Serum, designed to hydrate, brighten, and firm for a truly
+          luxurious complexion.
+        </p>
+        <p>
+          <span style="color: #e91e63; font-weight: bold">$75.00</span>
+          <del style="color: gray">$90.00</del>
+        </p>
+        <p>
+          <i class="fa-regular fa-star" style="color: plum"></i>
+          <i class="fa-regular fa-star" style="color: plum"></i>
+          <i class="fa-regular fa-star" style="color: plum"></i>
+          <i class="fa-regular fa-star" style="color: plum"></i>
+          <i class="fa-regular fa-star" style="color: plum"></i>
+          <i class="fa-regular fa-star" style="color: plum"></i>
+          <span class="sold">(368 reviews)</span>
+          <span class="sold">|</span>
+          <span class="sold">823 sold</span>
+        </p>
+        <label for="validationCustom04" class="form-label">Chose Size</label>
+        <select
+          class="form-select"
+          id="validationCustom04"
+          required
+          style="width: 200px"
+        >
+          <option selected disabled value="">30Ml</option>
+          <option>40Ml</option>
+          <option>10Ml</option>
+          <option>70Ml</option>
+        </select>
+        <div class="input-group" style="max-width: 230px; margin-top: 25px">
+          <span style="margin-top: 5px">Quantity</span>
+          <button
+            class="btn btn-sm btn-outline-dark"
+            type="button"
+            id="btn-minus"
+            style="margin-left: 10px"
+          >
+            -
+          </button>
+          <input
+            type="text"
+            class="form-control text-center"
+            value="1"
+            id="qty"
+            style="min-width: 50px"
+          />
+          <button
+            class="btn btn-sm btn-outline-dark"
+            type="button"
+            id="btn-plus"
+          >
+            +
+          </button>
+        </div>
+        <div class="buttons">
+          <button class="btn-pink">
+            <i class="fa-solid fa-cart-shopping" style="color: white"></i>
+            Add to Cart
+          </button>
+          <button class="btn-withe">Buy Now</button>
+        </div>
+      </div>
+    </div>
+    <!-- End LuxBeauty Radiant Glow Serum -->
+    <!-- Start Related Products  -->
+    <div class="productsContainers">
+      <h2 class="H2Re">Related Products</h2>
+      <div class="relatedBoxes">
+        <div class="ContainerBox1">
+          <img src="./mediaProduct/foundation.jfif" alt="" class="makeup" />
+          <p class="silk">LuxBeauty Silk Foundation</p>
+          <p class="Flawless">Flawless coverage with a natural finish.</p>
+          <p class="price">
+            <span>$55.00</span>
+            <del>$65.00</del>
+          </p>
+          <img src="./mediaProduct/cart.png" alt="" class="cart" />
+        </div>
+        <div class="ContainerBox1">
+          <img src="./mediaProduct/lip.jfif" alt="" class="makeup" />
+          <p class="silk">LuxBeauty Silk Foundation</p>
+          <p class="Flawless">Flawless coverage with a natural finish.</p>
+          <p class="price">
+            <span>$55.00</span>
+            <del>$65.00</del>
+          </p>
+          <img src="./mediaProduct/cart.png" alt="" class="cart" />
+        </div>
+        <div class="ContainerBox1">
+          <img src="./mediaProduct/Mascara .jpeg" alt="" class="makeup" />
+          <p class="silk">LuxBeauty Silk Foundation</p>
+          <p class="Flawless">Flawless coverage with a natural finish.</p>
+          <p class="price">
+            <span>$55.00</span>
+            <del>$65.00</del>
+          </p>
+          <img src="./mediaProduct/cart.png" alt="" class="cart" />
+        </div>
+        <div class="ContainerBox1">
+          <img src="./mediaProduct/eyeShadow.jfif" alt="" class="makeup" />
+          <p class="silk">LuxBeauty Silk Foundation</p>
+          <p class="Flawless">Flawless coverage with a natural finish.</p>
+          <p class="price">
+            <span>$55.00</span>
+            <del>$65.00</del>
+          </p>
+          <img src="./mediaProduct/cart.png" alt="" class="cart" />
+        </div>
+        <div class="ContainerBox1">
+          <img src="./mediaProduct/img1.jfif" alt="" class="makeup" />
+          <p class="silk">LuxBeauty Silk Foundation</p>
+          <p class="Flawless">Flawless coverage with a natural finish.</p>
+          <p class="price">
+            <span>$55.00</span>
+            <del>$65.00</del>
+          </p>
+          <img src="./mediaProduct/cart.png" alt="" class="cart" />
+        </div>
+      </div>
+    </div>
+    <!-- Collapse -->
+    <div class="accordion accordion-flush" id="accordionFlushExample">
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button
+            class="accordion-button collapsed"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#flush-collapseOne"
+            aria-expanded="false"
+            aria-controls="flush-collapseOne"
+            style="padding-left: 100px; font-weight: 700"
+          >
+            Product Benefits
+          </button>
+        </h2>
+        <div
+          id="flush-collapseOne"
+          class="accordion-collapse collapse"
+          data-bs-parent="#accordionFlushExample"
+        >
+          <div class="accordion-body" style="padding-left: 100px">
+            Placeholder content for this accordion, which is intended to
+            demonstrate the <code>.accordion-flush</code> class. This is the
+            first item’s accordion body.
+          </div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button
+            class="accordion-button collapsed"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#flush-collapseTwo"
+            aria-expanded="false"
+            aria-controls="flush-collapseTwo"
+            style="padding-left: 100px; font-weight: 700"
+          >
+            Key Ingredients
+          </button>
+        </h2>
+        <div
+          id="flush-collapseTwo"
+          class="accordion-collapse collapse"
+          data-bs-parent="#accordionFlushExample"
+        >
+          <div class="accordion-body" style="padding-left: 100px">
+            Placeholder content for this accordion, which is intended to
+            demonstrate the <code>.accordion-flush</code> class. This is the
+            second item’s accordion body. Let’s imagine this being filled with
+            some actual content.
+          </div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button
+            class="accordion-button collapsed"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#flush-collapseThree"
+            aria-expanded="false"
+            aria-controls="flush-collapseThree"
+            style="padding-left: 100px; font-weight: 700"
+          >
+            How to Use
+          </button>
+        </h2>
+        <div
+          id="flush-collapseThree"
+          class="accordion-collapse collapse"
+          data-bs-parent="#accordionFlushExample"
+        >
+          <div class="accordion-body" style="padding-left: 100px">
+            Placeholder content for this accordion, which is intended to
+            demonstrate the <code>.accordion-flush</code> class. This is the
+            third item’s accordion body. Nothing more exciting happening here in
+            terms of content, but just filling up the space to make it look, at
+            least at first glance, a bit more representative of how this would
+            look in a real-world application.
+          </div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button
+            class="accordion-button collapsed"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#flush-collapseOne"
+            aria-expanded="false"
+            aria-controls="flush-collapseOne"
+            style="padding-left: 100px; font-weight: 700"
+          >
+            Customer Reviews
+          </button>
+        </h2>
+        <div
+          id="flush-collapseOne"
+          class="accordion-collapse collapse"
+          data-bs-parent="#accordionFlushExample"
+        >
+          <div class="accordion-body" style="padding-left: 100px">
+            Placeholder content for this accordion, which is intended to
+            demonstrate the <code>.accordion-flush</code> class. This is the
+            first item’s accordion body.
+          </div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button
+            class="accordion-button collapsed"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#flush-collapseOne"
+            aria-expanded="false"
+            aria-controls="flush-collapseOne"
+            style="padding-left: 100px; font-weight: 700"
+          >
+            Frequently Asked Questions
+          </button>
+        </h2>
+        <div
+          id="flush-collapseOne"
+          class="accordion-collapse collapse"
+          data-bs-parent="#accordionFlushExample"
+        >
+          <div class="accordion-body" style="padding-left: 100px">
+            Placeholder content for this accordion, which is intended to
+            demonstrate the <code>.accordion-flush</code> class. This is the
+            first item’s accordion body.
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Start Subscribe to our newsletter -->
+    <div class="subscribeContainer">
+      <h2 class="subscribeTitle">Subscribe to our newsletter</h2>
+      <div class="subCpntainer">
+        <div class="input-container">
+          <i class="fas fa-envelope"></i>
+          <input
+            type="email"
+            placeholder="Input your email"
+            class="emailInput"
+          />
+        </div>
+        <button class="subscribeButton">Subscribe</button>
+      </div>
+    </div>
+    <!-- End Subscribe to our newsletter -->
+    <!-- Start Footer  -->
+    <div class="footer">
+      <div class="btn1">
+        <button class="english">English</button>
+      </div>
+      <div>
+        <p>© 2020 LuxBeauty</p>
+      </div>
+      <div>
+        <i class="fa-brands fa-facebook-f"></i>
+        <i class="fa-brands fa-instagram"></i>
+        <i class="fa-brands fa-twitter"></i>
+      </div>
+    </div>
+    <script src="./JS/product.js"></script>
+    <script src="./JS/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

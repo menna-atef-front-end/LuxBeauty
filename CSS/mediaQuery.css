@@ -1,0 +1,184 @@
+/* Small devices (landscape phones, 576px and up) */
+@media (min-width: 0px) and (max-width: 576px) {
+  /* Start Sction 1 */
+  .H1unveil {
+    font-size: 37px;
+    margin-right: 12px;
+  }
+
+  .Pdiscover {
+    font-size: 12px;
+    width: 291px;
+    margin-right: 16px;
+  }
+
+  .BTNdiscover {
+    border: none;
+    width: 152px;
+    margin-left: -2px;
+  }
+  .BTNshop {
+    margin-top: 15px;
+    width: 153px;
+    margin-left: -2px;
+  }
+  .bluser1 {
+    width: 186px;
+  }
+  /* End section 1 */
+  /* Start Explore Our Collections */
+  .img1 img {
+    width: 185px;
+    border-radius: 20px;
+    padding-bottom: 20px;
+    padding-left: 8px;
+  }
+  /* End Explore Our Collections */
+  /* Start Our Philosophy: Beauty, Refined */
+  .philosophyContainer {
+    padding-bottom: 71px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-top: 1px;
+  }
+  .salon {
+    width: 376px;
+  }
+  /* End Our Philosophy: Beauty, Refined */
+  /* Start Our Latest Arrivals & Bestsellers  */
+  .block1 {
+    width: 178px;
+    height: 359px;
+    margin-bottom: 20px;
+  }
+  .imgArrival {
+    width: 178px;
+  }
+  .viewProduct {
+    width: 144px;
+  }
+  /* End Our Latest Arrivals & Bestsellers  */
+  /* Start #LuxBeautyOnYou */
+  .imgLux {
+    padding-bottom: 20px;
+  }
+  /* Subscribe */
+  .subCpntainer {
+    display: flex;
+    flex-direction: column;
+  }
+  .subscribeButton {
+    margin-top: 10px;
+    width: 402px;
+    height: 53px;
+    margin-left: -3px;
+  }
+}
+
+/* Medium devices (tablets, 768px and up) */
+@media (min-width: 577px) and (max-width: 768px) {
+  /* Start Explore Our Collections */
+  .img1 img {
+    width: 186px;
+    padding-bottom: 20px;
+  }
+  /* End Explore Our Collections */
+  /* Start Our Philosophy: Beauty, Refined */
+  .philosophyContainer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+  /* End Our Philosophy: Beauty, Refined */
+  /* Start Our Latest Arrivals & Bestsellers  */
+  .block1 {
+    margin-bottom: 27px;
+  }
+  /* End Our Latest Arrivals & Bestsellers  */
+  /* Start #LuxBeautyOnYou */
+  .imgLux {
+    padding-bottom: 20px;
+  }
+}
+
+/* Large devices (desktops, 992px and up) */
+@media (min-width: 769px) and (max-width: 992px) {
+  /* Start Explore Our Collections */
+  .img1 img {
+    width: 188px;
+  }
+  /* End Explore Our Collections */
+  /* Start Our Philosophy: Beauty, Refined */
+  .philosophyContainer {
+    padding-bottom: 40px;
+  }
+  .salon {
+    width: 306px;
+  }
+  /* End Our Philosophy: Beauty, Refined */
+  /* Start Our Latest Arrivals & Bestsellers  */
+  .block1 {
+    margin-bottom: 27px;
+  }
+  /* End Our Latest Arrivals & Bestsellers  */
+  /* Start #LuxBeautyOnYou */
+  .imgLux {
+    padding-bottom: 20px;
+  }
+}
+
+/* X-Large devices (large desktops, 1200px and up) */
+@media (min-width: 993px) and (max-width: 1200px) {
+  /* Start Explore Our Collections */
+  .img1 img {
+    width: 229px;
+  }
+  /* End Explore Our Collections */
+  /* Start Our Philosophy: Beauty, Refined */
+  .philosophyContainer {
+    padding-bottom: 40px;
+  }
+  .salon {
+    width: 350px;
+  }
+  /* End Our Philosophy: Beauty, Refined */
+  /* Start Our Latest Arrivals & Bestsellers  */
+  .block1 {
+    width: 185px;
+    margin-bottom: 27px;
+  }
+  .imgArrival {
+    width: 185px;
+  }
+  .viewProduct {
+    width: 145px;
+    height: 32px;
+    margin-top: -7px;
+  }
+  /* End Our Latest Arrivals & Bestsellers  */
+  /* Start #LuxBeautyOnYou */
+  .imgLux {
+    padding-bottom: 20px;
+  }
+}
+
+/* XX-Large devices (larger desktops, 1400px and up) */
+@media (min-width: 1201px) and (max-width: 1400px) {
+  /* Start Explore Our Collections */
+  .img1 img {
+    width: 272px;
+  }
+  /* End Explore Our Collections */
+  /* Start Our Philosophy: Beauty, Refined */
+  .philosophyContainer {
+    padding-bottom: 40px;
+  }
+  /* End Our Philosophy: Beauty, Refined */
+  /* Start #LuxBeautyOnYou */
+  .imgLux {
+    padding-bottom: 20px;
+  }
+}

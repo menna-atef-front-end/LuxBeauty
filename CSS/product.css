@@ -1,0 +1,198 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Start LuxBeauty Radiant Glow Serum  */
+.serumContainer {
+    width: 100%;
+    padding: 40px;
+    padding-bottom: 60px;
+    display: flex;
+    justify-content: center;
+}
+
+
+.gallerySerum {
+    width: 100%;
+    margin-left: 184px;
+}
+
+.serumInfo {
+    width: 100%;
+    margin-right: 30px;
+}
+
+.Unlock {
+    font-size: 15px;
+    color: rgb(193, 193, 193);
+}
+
+.serumBig, .serum {
+    border-radius: 10px;
+}
+
+.sold {
+    color: rgb(193, 193, 193);
+    margin-left: 15px;
+}
+
+.serumBig {
+    width: 100%;
+    max-width: 430px;
+    padding-bottom: 20px;
+}
+
+.buttons {
+    padding-top: 30px;
+}
+
+.serum {
+    width: 105px;
+    opacity: 0.6;
+}
+
+.serum:hover {
+    opacity: 1;
+}
+
+.btn-pink {
+    width: 150px;
+    height: 30px;
+    background-color: #e92a88;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.btn-withe {
+    width: 120px;
+    height: 30px;
+    background: none;
+    border: 1px solid #e92a88;
+    border-radius: 10px;
+    color: #e92a88;
+    font-weight: 700;
+    font-size: 14px;
+}
+
+/* . Start Related Products */
+.productsContainers {
+    width: 100%;
+    padding: 40px;
+    padding-bottom: 60px;
+}
+
+.H2Re {
+    padding-left: 41px;
+    padding-bottom: 20px;
+}
+
+.relatedBoxes {
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+
+.ContainerBox1 {
+    width: 190px;
+    height: 350px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 7px 7px 10px rgba(0, 0, 0, 0.1);
+
+}
+
+.makeup {
+    width: 190px;
+    border-radius: 10px 10px 0px 0px;
+}
+
+.silk, .Flawless, .price {
+    padding-left: 16px;
+
+}
+
+.silk {
+    width: 154px;
+    font-weight: 700;
+}
+
+.Flawless {
+    margin-top: -17px;
+    color: rgb(210, 210, 210);
+    width: 170px;
+}
+
+.price span {
+    color: #e92a88;
+}
+
+.cart {
+    width: 26px;
+    border: 0.5px solid;
+    border-radius: 35px;
+    padding: 3px;
+    border-color: #d7d3d3;
+    margin-top: -50px;
+    margin-left: 157px;
+}
+/* subscribe */
+.subscribeContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-bottom: 50px;
+}
+.input-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+.subCpntainer {
+  display: flex;
+  justify-content: space-around;
+}
+.emailInput {
+  width: 400px;
+  height: 57px;
+  border: 1px solid #a1a1a1;
+  border-radius: 11px;
+}
+.input-container i {
+    position: absolute;
+    left: 11px;
+    color: #ccc;
+    top: 23px;
+    font-size: 17px;
+}
+.input-container input {
+  padding-left: 30px;
+}
+.subscribeButton {
+  margin-left: 10px;
+  border: none;
+  background-color: #fd949a;
+  width: 169px;
+  border-radius: 11px;
+  color: white;
+  font-weight: 700;
+  font-size: 19px;
+}
+/* Footer */
+.footer {
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+  padding-bottom: 10px;
+}
+.english {
+  border: 1px solid #b6b0b0;
+  width: 114px;
+  height: 34px;
+  border-radius: 5px;
+}

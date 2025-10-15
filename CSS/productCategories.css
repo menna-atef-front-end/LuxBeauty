@@ -1,0 +1,226 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.containerCollection {
+  width: 100%;
+  padding: 150px;
+  background-image: linear-gradient(rgba(255, 255, 255, 0.5),
+      rgba(255, 255, 255, 0.5)),
+    url("../MediaproductCategories/Aesthetic flat lay of elegant makeup products on a white table under natural lighting, including li.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-size: cover;
+}
+
+.Explore {
+  color: black;
+  font-size: 50px;
+  font-weight: 600;
+  text-align: center;
+}
+
+/* Start Our Signature Product Categories */
+.containerCategories {
+  width: 100%;
+  padding: 50px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  width: 100%;
+  justify-content: center;
+}
+
+.links .btn {
+  color: black;
+  text-decoration: none;
+  border: 1px solid rgb(209, 209, 209);
+  padding: 6px 30px;
+  border-radius: 50px;
+  font-weight: 800;
+  margin-left: 20px;
+  margin-top: 15px;
+  margin-bottom: 15px;
+}
+
+.links>.link {
+  background-color: #f72585;
+  color: white;
+}
+
+.textcategories {
+  width: 100%;
+  text-align: center;
+  padding-top: 25px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.txtPCat {
+  width: 500px;
+  color: rgb(194, 191, 191);
+}
+
+.gallery {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column;
+}
+
+.gallery1 {
+  width: 100%;
+  display: flex;
+  justify-content: space-evenly;
+  padding-top: 30px;
+  flex-wrap: wrap;
+}
+
+.block1 {
+  width: 320px;
+  height: 350px;
+  background-color: white;
+  border-radius: 20px;
+}
+
+.lip {
+  width: 320px;
+  height: 200px;
+}
+
+.septtxt, .liptxt, .button {
+  padding-left: 25px;
+}
+
+.liptxt {
+  padding-top: 12px;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.septtxt {
+  color: rgb(194, 191, 191);
+  margin-top: -15px;
+}
+
+.button {
+  color: #f72585;
+  display: flex;
+}
+
+i {
+  margin-top: 5px;
+  margin-left: 10px;
+}
+
+/* End Our Signature Product Categories */
+/* Start 🔹 Trending Collections Section: */
+.containerTrending {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-bottom: 50px;
+
+}
+
+.textTrendy {
+  width: 100%;
+  text-align: center;
+  padding-top: 25px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.trendingtxt {
+  color: rgb(194, 191, 191);
+  width: 600px;
+  padding-top: 20px;
+}
+
+.cateTrendiy {
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+
+.box1 {
+  width: 400px;
+  background-color: white;
+  box-shadow: 1px 1px 5px rgba(0, 0, 0, 0.1);
+  margin-bottom: 30px;
+  border-radius: 20px;
+  margin-top: 35px;
+}
+
+.lipCollection {
+  width: 400px;
+  height: 260px;
+  border-radius: 20px 20px 0px 0px;
+}
+/* subscribe */
+.subscribeContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-bottom: 50px;
+}
+.input-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+.subCpntainer {
+  display: flex;
+  justify-content: space-around;
+}
+.emailInput {
+  width: 400px;
+  height: 57px;
+  border: 1px solid #a1a1a1;
+  border-radius: 11px;
+}
+.input-container i {
+  position: absolute;
+  left: 1px;
+  color: #ccc;
+  top: 16px;
+  font-size: 17px;
+}
+.input-container input {
+  padding-left: 30px;
+}
+.subscribeButton {
+  margin-left: 10px;
+  border: none;
+  background-color: #fd949a;
+  width: 169px;
+  border-radius: 11px;
+  color: white;
+  font-weight: 700;
+  font-size: 19px;
+}
+/* Footer */
+.footer {
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+  padding-bottom: 10px;
+}
+.english {
+  border: 1px solid #b6b0b0;
+  width: 114px;
+  height: 34px;
+  border-radius: 5px;
+}

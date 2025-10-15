@@ -1,0 +1,240 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+/* Start Navbar */
+.logo-container {
+  display: flex;
+  align-items: center;
+}
+
+.logo-container img {
+  margin-right: 10px;
+}
+/* End Navbar */
+/* Start Sction 1 */
+.containerSection1 {
+  width: 100%;
+  padding: 200px;
+  background-image: url("../Media/makup.jpeg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  opacity: 0.8;
+}
+.RadianceConatainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #fff;
+}
+.H1unveil {
+  font-size: 3rem;
+  font-weight: bolder;
+  margin-top: 20px;
+}
+.Pdiscover {
+  width: 480px;
+  text-align: center;
+}
+.BTNdiscover {
+  border: none;
+  width: 189px;
+  height: 37px;
+  border-radius: 6px;
+  color: #fff;
+  background-color: #fd7981;
+}
+.BTNshop {
+  border: none;
+  width: 113px;
+  height: 37px;
+  border-radius: 6px;
+  color: #fd7981;
+}
+/* End section 1 */
+/* Start Explore Our Collections */
+.collectionContainer {
+  width: 100%;
+  padding-top: 50px;
+  padding-bottom: 50px;
+}
+.H2collection {
+  text-align: center;
+  padding-bottom: 25px;
+}
+.imgsCollections {
+  display: flex;
+  flex-wrap: wrap;
+  width: 100%;
+  display: flex;
+  justify-content: space-evenly;
+}
+.img1 {
+  width: 200px;
+}
+.img1 img {
+  width: 300px;
+  border-radius: 20px;
+}
+/* Start Our Philosophy: Beauty, Refined */
+.philosophyContainer {
+  width: 100%;
+  display: flex;
+  justify-content: space-evenly;
+  padding-top: 40px;
+  padding-bottom: 40px;
+}
+.philosophyText {
+  padding-top: 50px;
+}
+.Pphilosophy {
+  width: 380px;
+  color: rgb(164, 164, 164);
+}
+.salon {
+  width: 400px;
+  border-radius: 20px;
+}
+/* End Our Philosophy: Beauty, Refined */
+/* Start Our Latest Arrivals & Bestsellers  */
+.arrivalConainer {
+  width: 100%;
+}
+
+.allBlocks {
+  width: 100%;
+  display: flex;
+  justify-content: space-evenly;
+  padding-top: 50px;
+  padding-bottom: 50px;
+  flex-wrap: wrap;
+}
+.arrivalText h2 {
+  text-align: center;
+  padding-top: 40px;
+}
+.block1 {
+  width: 200px;
+  height: 351px;
+  background-color: White;
+  box-shadow: 1px 1px 10px 4px rgba(0, 0, 0, 0.1);
+  border-radius: 20px;
+}
+.imgArrival {
+  width: 200px;
+  border-radius: 20px;
+}
+.p1Block {
+  font-size: 21px;
+  font-weight: bold;
+  padding-left: 12px;
+  padding-top: 20px;
+}
+.p2Block {
+  padding-left: 12px;
+  margin-top: -11px;
+  color: #a09c9c;
+}
+.viewProduct {
+  width: 175px;
+  height: 34px;
+  border-radius: 7px;
+  background-color: #f33ef3;
+  color: white;
+  font-weight: bold;
+  border: none;
+  margin-left: 12px;
+}
+/* End Our Latest Arrivals & Bestsellers  */
+.customersContainer {
+  padding-bottom: 60px;
+}
+.Customers {
+  text-align: center;
+  padding-top: 60px;
+  padding-bottom: 30px;
+}
+/* Start #LuxBeautyOnYou */
+.LuxBeautyContainer {
+  width: 100%;
+  padding-top: 50px;
+  padding-bottom: 50px;
+}
+.LuxBeautyOnYou {
+  text-align: center;
+}
+.LuxBeautyImages {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  padding-top: 30px;
+}
+.imgLux {
+  width: 200px;
+  border-radius: 20px;
+  margin-left: 20px;
+}
+/* End #LuxBeautyOnYou  */
+.LuxBeautyLogo {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding-top: 20px;
+}
+/* ----------------- */
+.subscribeContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-bottom: 50px;
+}
+.input-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+.subCpntainer {
+  display: flex;
+  justify-content: space-around;
+}
+.emailInput {
+  width: 400px;
+  height: 57px;
+  border: 1px solid #a1a1a1;
+  border-radius: 11px;
+}
+.input-container i {
+  position: absolute;
+  left: 11px;
+  color: #ccc;
+  top: 23px;
+  font-size: 17px;
+}
+.input-container input {
+  padding-left: 30px;
+}
+.subscribeButton {
+  margin-left: 10px;
+  border: none;
+  background-color: #fd949a;
+  width: 169px;
+  border-radius: 11px;
+  color: white;
+  font-weight: 700;
+  font-size: 19px;
+}
+/* Footer */
+.footer {
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+  padding-bottom: 10px;
+}
+.english {
+  border: 1px solid #b6b0b0;
+  width: 114px;
+  height: 34px;
+  border-radius: 5px;
+}
